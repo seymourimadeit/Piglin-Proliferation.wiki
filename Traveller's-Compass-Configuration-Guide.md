@@ -1,3 +1,5 @@
+# WIP - this concerns an unreleased feature and is not finished!
+
 The Traveller's Compass points to a random biome or structure within its search pool - its contents can be heavily customised by users, modders and modpack developers!
 
 ## Whitelists vs Blacklists
