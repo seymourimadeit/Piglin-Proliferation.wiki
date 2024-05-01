@@ -1,0 +1,1 @@
+They spawn naturally and through manual zombification
